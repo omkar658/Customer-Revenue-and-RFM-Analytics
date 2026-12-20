@@ -176,7 +176,7 @@ https://github.com/omkar658/Customer-Revenue-and-RFM-Analytics/blob/main/Busines
 ### RFM Analysis
 
 Displays customer segmentation, RFM performance scores, customer value by segment, and churn trends across different time periods.
-
+https://github.com/omkar658/Customer-Revenue-and-RFM-Analytics/blob/main/RFM%20Analysis%20by%20Country.png
 
 
 
