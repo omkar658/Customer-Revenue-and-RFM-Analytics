@@ -168,6 +168,8 @@ The following screenshots showcase the interactive Power BI dashboard.
 ### Dashboard Overview
 
 Displays overall customer performance, revenue contribution by segment, revenue retention, and monthly, quarterly, and yearly revenue trends.
+https://github.com/omkar658/Customer-Revenue-and-RFM-Analytics/blob/main/Business_Overview%20by%20Revenue.png
+
 
 
 
